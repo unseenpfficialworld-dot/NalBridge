@@ -23,7 +23,7 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Build Debug APK
+      - name: Build Clean APK
         working-directory: android_bridge
         run: gradle assembleDebug --no-daemon --stacktrace
 

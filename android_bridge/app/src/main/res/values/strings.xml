@@ -1,4 +1,4 @@
 <resources>
     <string name="app_name">NalBridge</string>
-    <string name="accessibility_desc">Connects Termux Nal OS to installed AI apps (ChatGPT, DeepSeek, Claude, Gemini, Kimi, Grok, Perplexity, Qwen, MiniMax, Vibe, Indus, Z Chat, NotebookLM) on Android 8-15.</string>
+    <string name="accessibility_desc">Connects your local Termux Nal OS to installed AI apps on your device (Android 8-15).</string>
 </resources>
